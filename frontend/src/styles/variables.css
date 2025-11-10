@@ -1,0 +1,319 @@
+/* ==================== THEME VARIABLES ==================== */
+/* This file contains additional theme variables and component-specific styling */
+
+:root {
+  /* ========== PRODUCT CARD STYLES ========== */
+  --product-card-bg: var(--white);
+  --product-card-border: var(--gray-200);
+  --product-card-hover-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  --product-card-transition: all 0.3s ease;
+  
+  /* ========== HEADER STYLES ========== */
+  --header-bg: var(--white);
+  --header-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --header-border: var(--gray-200);
+  
+  /* ========== SIDEBAR STYLES ========== */
+  --sidebar-width: 280px;
+  --sidebar-bg: var(--white);
+  --sidebar-border: var(--gray-200);
+  
+  /* ========== FOOTER STYLES ========== */
+  --footer-bg: var(--gray-900);
+  --footer-text: var(--gray-300);
+  --footer-heading: var(--white);
+  
+  /* ========== CART STYLES ========== */
+  --cart-item-bg: var(--white);
+  --cart-item-border: var(--gray-200);
+  --cart-badge-bg: var(--error-color);
+  --cart-badge-text: var(--white);
+  
+  /* ========== BADGE SPECIFIC ========== */
+  --badge-new: #22c55e;
+  --badge-sale: #ef4444;
+  --badge-featured: #f59e0b;
+  --badge-out-of-stock: #6b7280;
+  
+  /* ========== RATING STARS ========== */
+  --star-filled: #fbbf24;
+  --star-empty: #d1d5db;
+  
+  /* ========== MODAL STYLES ========== */
+  --modal-backdrop: rgba(0, 0, 0, 0.5);
+  --modal-bg: var(--white);
+  --modal-border-radius: var(--radius-lg);
+  
+  /* ========== TOAST NOTIFICATION ========== */
+  --toast-success-bg: #d1fae5;
+  --toast-success-border: #10b981;
+  --toast-error-bg: #fee2e2;
+  --toast-error-border: #ef4444;
+  --toast-warning-bg: #fef3c7;
+  --toast-warning-border: #f59e0b;
+  --toast-info-bg: #dbeafe;
+  --toast-info-border: #3b82f6;
+  
+  /* ========== DROPDOWN STYLES ========== */
+  --dropdown-bg: var(--white);
+  --dropdown-border: var(--gray-200);
+  --dropdown-shadow: var(--shadow-lg);
+  --dropdown-item-hover: var(--gray-50);
+  
+  /* ========== PAGINATION ========== */
+  --pagination-active-bg: var(--primary-color);
+  --pagination-active-text: var(--white);
+  --pagination-hover-bg: var(--gray-100);
+  
+  /* ========== TABS ========== */
+  --tab-active-border: var(--primary-color);
+  --tab-inactive-text: var(--gray-500);
+  --tab-active-text: var(--primary-color);
+  
+  /* ========== PRICE STYLES ========== */
+  --price-current: var(--gray-900);
+  --price-original: var(--gray-400);
+  --price-discount: var(--error-color);
+  
+  /* ========== LOADER STYLES ========== */
+  --loader-primary: var(--primary-color);
+  --loader-secondary: var(--gray-200);
+  
+  /* ========== SKELETON LOADER ========== */
+  --skeleton-bg: var(--gray-200);
+  --skeleton-highlight: var(--gray-300);
+  
+  /* ========== DIVIDER ========== */
+  --divider-color: var(--gray-200);
+  
+  /* ========== HOVER EFFECTS ========== */
+  --hover-overlay: rgba(0, 0, 0, 0.05);
+  
+  /* ========== FOCUS RING ========== */
+  --focus-ring-color: var(--primary-color);
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  
+  /* ========== BREAKPOINTS (for JS) ========== */
+  --breakpoint-xs: 480px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+/* ==================== DARK MODE VARIABLES ==================== */
+/* Optional: Add dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root.dark-mode {
+    /* Background Colors */
+    --gray-50: #1f2937;
+    --gray-100: #374151;
+    --gray-200: #4b5563;
+    --gray-900: #f9fafb;
+    
+    /* Component Colors */
+    --product-card-bg: #1f2937;
+    --header-bg: #111827;
+    --sidebar-bg: #1f2937;
+    --cart-item-bg: #1f2937;
+    --modal-bg: #1f2937;
+    --dropdown-bg: #1f2937;
+  }
+}
+
+/* ==================== COMPONENT SPECIFIC MIXINS ==================== */
+
+/* These CSS custom properties can be used for consistent spacing */
+.spacing-section {
+  --section-padding-y: var(--spacing-3xl);
+  --section-padding-x: var(--spacing-xl);
+}
+
+.spacing-card {
+  --card-padding: var(--spacing-lg);
+  --card-gap: var(--spacing-md);
+}
+
+.spacing-list {
+  --list-gap: var(--spacing-md);
+  --list-item-padding: var(--spacing-sm);
+}
+
+/* ==================== ASPECT RATIOS ==================== */
+:root {
+  --aspect-square: 1 / 1;
+  --aspect-portrait: 3 / 4;
+  --aspect-landscape: 4 / 3;
+  --aspect-wide: 16 / 9;
+  --aspect-ultrawide: 21 / 9;
+}
+
+/* ==================== IMAGE OVERLAY GRADIENTS ==================== */
+:root {
+  --gradient-overlay-dark: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+  
+  --gradient-overlay-light: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.9) 100%
+  );
+  
+  --gradient-primary: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  
+  --gradient-secondary: linear-gradient(
+    135deg,
+    var(--secondary-color) 0%,
+    var(--secondary-dark) 100%
+  );
+  
+  --gradient-accent: linear-gradient(
+    135deg,
+    var(--accent-color) 0%,
+    var(--accent-dark) 100%
+  );
+}
+
+/* ==================== ANIMATION TIMINGS ==================== */
+:root {
+  --animation-duration-fast: 150ms;
+  --animation-duration-normal: 300ms;
+  --animation-duration-slow: 500ms;
+  
+  --animation-easing-linear: linear;
+  --animation-easing-ease: ease;
+  --animation-easing-ease-in: ease-in;
+  --animation-easing-ease-out: ease-out;
+  --animation-easing-ease-in-out: ease-in-out;
+  --animation-easing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* ==================== FILTER EFFECTS ==================== */
+:root {
+  --blur-sm: blur(4px);
+  --blur-md: blur(8px);
+  --blur-lg: blur(16px);
+  
+  --brightness-hover: brightness(1.1);
+  --brightness-active: brightness(0.9);
+  
+  --grayscale-full: grayscale(100%);
+  --grayscale-partial: grayscale(50%);
+}
+
+/* ==================== GRID LAYOUT VARIABLES ==================== */
+:root {
+  --grid-columns-mobile: 1;
+  --grid-columns-tablet: 2;
+  --grid-columns-desktop: 3;
+  --grid-columns-wide: 4;
+  
+  --grid-gap-small: var(--spacing-sm);
+  --grid-gap-medium: var(--spacing-md);
+  --grid-gap-large: var(--spacing-lg);
+}
+
+/* ==================== FORM ELEMENT HEIGHTS ==================== */
+:root {
+  --input-height-sm: 32px;
+  --input-height-md: 40px;
+  --input-height-lg: 48px;
+  
+  --button-height-sm: 32px;
+  --button-height-md: 40px;
+  --button-height-lg: 48px;
+}
+
+/* ==================== ICON SIZES ==================== */
+:root {
+  --icon-xs: 12px;
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+  --icon-xl: 32px;
+  --icon-2xl: 48px;
+}
+
+/* ==================== BORDER WIDTHS ==================== */
+:root {
+  --border-width-thin: 1px;
+  --border-width-medium: 2px;
+  --border-width-thick: 4px;
+}
+
+/* ==================== OPACITY VALUES ==================== */
+:root {
+  --opacity-0: 0;
+  --opacity-10: 0.1;
+  --opacity-20: 0.2;
+  --opacity-30: 0.3;
+  --opacity-40: 0.4;
+  --opacity-50: 0.5;
+  --opacity-60: 0.6;
+  --opacity-70: 0.7;
+  --opacity-80: 0.8;
+  --opacity-90: 0.9;
+  --opacity-100: 1;
+}
+
+/* ==================== LINE HEIGHTS ==================== */
+:root {
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+}
+
+/* ==================== LETTER SPACING ==================== */
+:root {
+  --letter-spacing-tighter: -0.05em;
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+  --letter-spacing-widest: 0.1em;
+}
+
+/* ==================== CUSTOM SCROLLBAR VARIABLES ==================== */
+:root {
+  --scrollbar-width: 10px;
+  --scrollbar-track-bg: var(--gray-100);
+  --scrollbar-thumb-bg: var(--gray-400);
+  --scrollbar-thumb-hover-bg: var(--gray-500);
+  --scrollbar-border-radius: var(--radius-full);
+}
+
+/* ==================== COMPONENT STATE COLORS ==================== */
+:root {
+  /* Disabled State */
+  --disabled-bg: var(--gray-200);
+  --disabled-text: var(--gray-400);
+  --disabled-opacity: 0.6;
+  
+  /* Active State */
+  --active-bg: var(--primary-lighter);
+  --active-border: var(--primary-color);
+  
+  /* Hover State */
+  --hover-bg: var(--gray-50);
+  --hover-border: var(--gray-300);
+}
+
+/* ==================== PRINT STYLES VARIABLES ==================== */
+@media print {
+  :root {
+    --print-bg: white;
+    --print-text: black;
+    --print-border: black;
+  }
+}

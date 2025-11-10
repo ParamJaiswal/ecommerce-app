@@ -1,0 +1,569 @@
+/* ==================== RESPONSIVE UTILITIES ==================== */
+
+/* ========== DISPLAY UTILITIES ========== */
+
+/* Hide on Mobile */
+@media (max-width: 767px) {
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* Hide on Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hide-tablet {
+    display: none !important;
+  }
+}
+
+/* Hide on Desktop */
+@media (min-width: 1024px) {
+  .hide-desktop {
+    display: none !important;
+  }
+}
+
+/* Show only on Mobile */
+.show-mobile {
+  display: none !important;
+}
+
+@media (max-width: 767px) {
+  .show-mobile {
+    display: block !important;
+  }
+  
+  .show-mobile-flex {
+    display: flex !important;
+  }
+  
+  .show-mobile-grid {
+    display: grid !important;
+  }
+}
+
+/* Show only on Tablet */
+.show-tablet {
+  display: none !important;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .show-tablet {
+    display: block !important;
+  }
+  
+  .show-tablet-flex {
+    display: flex !important;
+  }
+  
+  .show-tablet-grid {
+    display: grid !important;
+  }
+}
+
+/* Show only on Desktop */
+.show-desktop {
+  display: none !important;
+}
+
+@media (min-width: 1024px) {
+  .show-desktop {
+    display: block !important;
+  }
+  
+  .show-desktop-flex {
+    display: flex !important;
+  }
+  
+  .show-desktop-grid {
+    display: grid !important;
+  }
+}
+
+/* ========== MOBILE FIRST BREAKPOINTS (max-width: 767px) ========== */
+@media (max-width: 767px) {
+  /* Container */
+  .container {
+    padding: 0 var(--spacing-md);
+  }
+  
+  /* Typography */
+  h1 { font-size: var(--fs-3xl); }
+  h2 { font-size: var(--fs-2xl); }
+  h3 { font-size: var(--fs-xl); }
+  h4 { font-size: var(--fs-lg); }
+  
+  /* Grid Systems */
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  
+  .grid-mobile-2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-sm);
+  }
+  
+  /* Flex Direction */
+  .flex-mobile-column {
+    flex-direction: column;
+  }
+  
+  .flex-mobile-reverse {
+    flex-direction: column-reverse;
+  }
+  
+  /* Spacing */
+  .mobile-p-sm { padding: var(--spacing-sm); }
+  .mobile-p-md { padding: var(--spacing-md); }
+  .mobile-p-lg { padding: var(--spacing-lg); }
+  
+  .mobile-m-sm { margin: var(--spacing-sm); }
+  .mobile-m-md { margin: var(--spacing-md); }
+  .mobile-m-lg { margin: var(--spacing-lg); }
+  
+  /* Text Alignment */
+  .mobile-text-center { text-align: center; }
+  .mobile-text-left { text-align: left; }
+  
+  /* Width */
+  .mobile-full-width {
+    width: 100%;
+  }
+  
+  /* Button Sizes */
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .btn-mobile-sm {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--fs-sm);
+  }
+  
+  /* Card Adjustments */
+  .card {
+    border-radius: var(--radius-md);
+  }
+  
+  .card-body {
+    padding: var(--spacing-md);
+  }
+  
+  /* Modal Full Screen on Mobile */
+  .modal-mobile-fullscreen {
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    border-radius: 0;
+  }
+  
+  /* Navigation */
+  .nav-mobile-stack {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .nav-mobile-stack > * {
+    width: 100%;
+    text-align: center;
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--gray-200);
+  }
+  
+  /* Header Adjustments */
+  .header-mobile {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+  
+  /* Product Grid */
+  .product-grid-mobile {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-sm);
+  }
+  
+  /* Form Elements */
+  .form-group {
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .form-row-mobile {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  
+  /* Table Responsive */
+  .table-mobile-cards {
+    display: block;
+  }
+  
+  .table-mobile-cards thead {
+    display: none;
+  }
+  
+  .table-mobile-cards tbody,
+  .table-mobile-cards tr,
+  .table-mobile-cards td {
+    display: block;
+    width: 100%;
+  }
+  
+  .table-mobile-cards tr {
+    margin-bottom: var(--spacing-md);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+  }
+  
+  /* Sidebar Full Width */
+  .sidebar-mobile-full {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: var(--z-modal);
+  }
+}
+
+/* ========== TABLET BREAKPOINT (768px - 1023px) ========== */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* Container */
+  .container {
+    padding: 0 var(--spacing-lg);
+  }
+  
+  /* Grid Systems */
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .grid-tablet-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  /* Product Grid */
+  .product-grid-tablet {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  /* Flex Direction */
+  .flex-tablet-row {
+    flex-direction: row;
+  }
+  
+  .flex-tablet-column {
+    flex-direction: column;
+  }
+  
+  /* Spacing */
+  .tablet-p-md { padding: var(--spacing-md); }
+  .tablet-p-lg { padding: var(--spacing-lg); }
+  
+  .tablet-m-md { margin: var(--spacing-md); }
+  .tablet-m-lg { margin: var(--spacing-lg); }
+  
+  /* Width */
+  .tablet-half-width {
+    width: 50%;
+  }
+  
+  /* Typography */
+  .tablet-text-center { text-align: center; }
+  .tablet-text-left { text-align: left; }
+}
+
+/* ========== DESKTOP BREAKPOINT (1024px+) ========== */
+@media (min-width: 1024px) {
+  /* Container */
+  .container {
+    max-width: var(--container-max-width);
+  }
+  
+  /* Grid Systems */
+  .grid-desktop-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .grid-desktop-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  
+  /* Hover Effects (only on desktop) */
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Sidebar Layouts */
+  .desktop-sidebar-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  /* Multi-column Text */
+  .desktop-columns-2 {
+    column-count: 2;
+    column-gap: var(--spacing-xl);
+  }
+  
+  .desktop-columns-3 {
+    column-count: 3;
+    column-gap: var(--spacing-xl);
+  }
+}
+
+/* ========== LARGE DESKTOP BREAKPOINT (1280px+) ========== */
+@media (min-width: 1280px) {
+  /* Container */
+  .container-xl {
+    max-width: 1400px;
+  }
+  
+  /* Grid Systems */
+  .grid-xl-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  
+  .grid-xl-6 {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  
+  /* Product Grid */
+  .product-grid-xl {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* ========== EXTRA LARGE DESKTOP (1536px+) ========== */
+@media (min-width: 1536px) {
+  /* Container */
+  .container-2xl {
+    max-width: 1600px;
+  }
+  
+  /* Grid Systems */
+  .grid-2xl-6 {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* ========== LANDSCAPE ORIENTATION ========== */
+@media (orientation: landscape) and (max-height: 600px) {
+  /* Reduce vertical spacing in landscape */
+  .landscape-compact {
+    padding-top: var(--spacing-sm);
+    padding-bottom: var(--spacing-sm);
+  }
+  
+  /* Modal adjustments */
+  .modal-landscape {
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+}
+
+/* ========== RESPONSIVE IMAGES ========== */
+.img-responsive {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.img-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.img-contain {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ========== ASPECT RATIO CONTAINERS ========== */
+.aspect-ratio-box {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.aspect-ratio-box > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.aspect-square {
+  padding-bottom: 100%;
+}
+
+.aspect-video {
+  padding-bottom: 56.25%; /* 16:9 */
+}
+
+.aspect-portrait {
+  padding-bottom: 133.33%; /* 3:4 */
+}
+
+.aspect-landscape {
+  padding-bottom: 75%; /* 4:3 */
+}
+
+/* ========== RESPONSIVE SPACING ========== */
+@media (max-width: 767px) {
+  .section-padding {
+    padding: var(--spacing-xl) 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: var(--spacing-2xl) 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding: var(--spacing-3xl) 0;
+  }
+}
+
+/* ========== RESPONSIVE TEXT SIZES ========== */
+.text-responsive-xs {
+  font-size: clamp(0.625rem, 0.5rem + 0.5vw, 0.75rem);
+}
+
+.text-responsive-sm {
+  font-size: clamp(0.75rem, 0.625rem + 0.5vw, 0.875rem);
+}
+
+.text-responsive-base {
+  font-size: clamp(0.875rem, 0.75rem + 0.5vw, 1rem);
+}
+
+.text-responsive-lg {
+  font-size: clamp(1rem, 0.875rem + 0.5vw, 1.125rem);
+}
+
+.text-responsive-xl {
+  font-size: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
+}
+
+.text-responsive-2xl {
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.5rem);
+}
+
+.text-responsive-3xl {
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 1.875rem);
+}
+
+.text-responsive-4xl {
+  font-size: clamp(1.875rem, 1.5rem + 1.5vw, 2.25rem);
+}
+
+/* ========== CONTAINER QUERIES (Modern Browsers) ========== */
+@supports (container-type: inline-size) {
+  .container-query {
+    container-type: inline-size;
+  }
+  
+  @container (min-width: 400px) {
+    .cq-card {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+    }
+  }
+  
+  @container (min-width: 600px) {
+    .cq-card {
+      grid-template-columns: 1fr 3fr;
+    }
+  }
+}
+
+/* ========== PRINT STYLES ========== */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+  
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+  
+  .card,
+  .btn {
+    box-shadow: none;
+    border: 1px solid #000;
+  }
+  
+  a {
+    text-decoration: underline;
+    color: black;
+  }
+  
+  /* Page breaks */
+  .page-break-before {
+    page-break-before: always;
+  }
+  
+  .page-break-after {
+    page-break-after: always;
+  }
+  
+  .page-break-inside-avoid {
+    page-break-inside: avoid;
+  }
+}
+
+/* ========== REDUCED MOTION ========== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========== HIGH CONTRAST MODE ========== */
+@media (prefers-contrast: high) {
+  :root {
+    --primary-color: #0000ff;
+    --border-width-thin: 2px;
+    --border-width-medium: 3px;
+  }
+  
+  .btn {
+    border: 2px solid currentColor;
+  }
+  
+  a {
+    text-decoration: underline;
+  }
+}
